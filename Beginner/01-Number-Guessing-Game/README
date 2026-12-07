@@ -1,1 +1,11 @@
+## Game Rules
 
+- The computer randomly selects an integer between 1 and 100.
+
+- The player has a maximum of seven valid attempts.
+
+- The program provides feedback indicating whether the guess is too high or too low.
+
+- Invalid inputs and out-of-range numbers do not count toward the attempt limit.
+
+- The game ends when the player guesses correctly or exhausts all seven attempts.
